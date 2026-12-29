@@ -15,6 +15,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+#[cfg(feature = "metadata-hash")]
+use crate::builder::MetadataExtraInfo;
 use crate::{write_file_if_changed, CargoCommandVersioned, OFFLINE};
 
 use build_helper::rerun_if_changed;
@@ -118,6 +120,7 @@ pub(crate) fn create_and_compile(
 	features_to_enable: Vec<String>,
 	bloaty_blob_out_name_override: Option<String>,
 	check_for_runtime_version_section: bool,
+	#[cfg(feature = "metadata-hash")] enable_metadata_hash: Option<MetadataExtraInfo>,
 ) -> (Option<WasmBinary>, WasmBinaryBloaty) {
 	let runtime_workspace_root = get_wasm_workspace_root();
 	let runtime_workspace = runtime_workspace_root.join("wbuild");
@@ -134,11 +137,49 @@ pub(crate) fn create_and_compile(
 
 	let build_config = BuildConfiguration::detect(&project);
 
-	// Build the bloaty runtime blob
-	build_bloaty_blob(&build_config.blob_build_profile, &project, default_rustflags, cargo_cmd);
-
 	// Get the name of the bloaty runtime blob.
 	let bloaty_blob_default_name = get_blob_name(project_cargo_toml);
+
+	// Build the bloaty runtime blob.
+	#[cfg(feature = "metadata-hash")]
+	match enable_metadata_hash {
+		Some(extra_info) => {
+			// When the metadata hash is enabled the runtime is built twice: once to read its
+			// metadata and compute the hash, then again with `RUNTIME_METADATA_HASH` set.
+			build_bloaty_blob(
+				&build_config.blob_build_profile,
+				&project,
+				default_rustflags,
+				cargo_cmd.clone(),
+				None,
+			);
+
+			let raw_blob_path = project
+				.join("target/wasm32-unknown-unknown")
+				.join(build_config.blob_build_profile.directory())
+				.join(format!("{}.wasm", bloaty_blob_default_name));
+			let hash = crate::metadata_hash::generate_metadata_hash(&raw_blob_path, extra_info);
+
+			build_bloaty_blob(
+				&build_config.blob_build_profile,
+				&project,
+				default_rustflags,
+				cargo_cmd,
+				Some(hash),
+			);
+		},
+		None => build_bloaty_blob(
+			&build_config.blob_build_profile,
+			&project,
+			default_rustflags,
+			cargo_cmd,
+			None,
+		),
+	}
+
+	// If the feature is not enabled, we only need to build once.
+	#[cfg(not(feature = "metadata-hash"))]
+	build_bloaty_blob(&build_config.blob_build_profile, &project, default_rustflags, cargo_cmd);
 	let bloaty_blob_out_name =
 		bloaty_blob_out_name_override.unwrap_or_else(|| bloaty_blob_default_name.clone());
 
@@ -715,6 +756,7 @@ fn build_bloaty_blob(
 	project: &Path,
 	default_rustflags: &str,
 	cargo_cmd: CargoCommandVersioned,
+	#[cfg(feature = "metadata-hash")] metadata_hash: Option<[u8; 32]>,
 ) {
 	let manifest_path = project.join("Cargo.toml");
 	let mut build_cmd = cargo_cmd.command();
@@ -739,6 +781,11 @@ fn build_bloaty_blob(
 		.env_remove("CARGO_ENCODED_RUSTFLAGS")
 		// We don't want to call ourselves recursively
 		.env(crate::SKIP_BUILD_ENV, "");
+
+	#[cfg(feature = "metadata-hash")]
+	if let Some(hash) = metadata_hash {
+		build_cmd.env("RUNTIME_METADATA_HASH", array_bytes::bytes2hex("0x", &hash));
+	}
 
 	if super::color_output_enabled() {
 		build_cmd.arg("--color=always");
