@@ -22405,3 +22405,790 @@ dependencies = [
  "libc",
  "pkg-config",
 ]
+
+[[patch.unused]]
+name = "frame-system"
+version = "4.0.0-dev"
+
+[[patch.unused]]
+name = "frame-system-benchmarking"
+version = "4.0.0-dev"
+
+[[patch.unused]]
+name = "frame-system-rpc-runtime-api"
+version = "4.0.0-dev"
+
+[[patch.unused]]
+name = "sp-crypto-ec-utils"
+version = "0.10.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "binary-merkle-tree"
+version = "13.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "fork-tree"
+version = "12.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-benchmarking"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-benchmarking-cli"
+version = "32.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-election-provider-solution-type"
+version = "13.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-election-provider-support"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-executive"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-metadata-hash-extension"
+version = "0.1.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-remote-externalities"
+version = "0.35.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-support"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-support-procedural"
+version = "23.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-support-procedural-tools"
+version = "10.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-support-procedural-tools-derive"
+version = "11.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "frame-try-runtime"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "mmr-rpc"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-authority-discovery"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-authorship"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-babe"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-bags-list"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-balances"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-collective"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-election-provider-multi-phase"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-election-provider-support-benchmarking"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-elections-phragmen"
+version = "29.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-grandpa"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-guard-session"
+version = "0.0.1"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-identity"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-im-online"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-indices"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-mmr"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-multisig"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-nomination-pools"
+version = "25.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-nomination-pools-runtime-api"
+version = "23.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-offences"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-preimage"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-proxy"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-scheduler"
+version = "29.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-session"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-staking"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-staking-reward-curve"
+version = "11.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-staking-reward-fn"
+version = "19.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-staking-runtime-api"
+version = "14.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-sudo"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-timestamp"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-transaction-payment"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-transaction-payment-rpc"
+version = "30.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-transaction-payment-rpc-runtime-api"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-treasury"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-tx-pause"
+version = "9.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "pallet-utility"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-allocator"
+version = "23.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-authority-discovery"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-block-builder"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-chain-spec"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-chain-spec-derive"
+version = "11.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-cli"
+version = "0.36.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-client-api"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-client-db"
+version = "0.35.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-consensus"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-consensus-babe"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-consensus-babe-rpc"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-consensus-epochs"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-consensus-grandpa"
+version = "0.19.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-consensus-grandpa-rpc"
+version = "0.19.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-consensus-slots"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-executor"
+version = "0.32.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-executor-common"
+version = "0.29.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-executor-wasmtime"
+version = "0.29.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-informant"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-keystore"
+version = "25.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-mixnet"
+version = "0.4.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-network"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-network-bitswap"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-network-common"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-network-gossip"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-network-light"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-network-sync"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-network-transactions"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-offchain"
+version = "29.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-proposer-metrics"
+version = "0.17.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-rpc"
+version = "29.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-rpc-api"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-rpc-server"
+version = "11.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-rpc-spec-v2"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-service"
+version = "0.35.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-state-db"
+version = "0.30.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-storage-monitor"
+version = "0.16.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-sync-state-rpc"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-sysinfo"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-telemetry"
+version = "15.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-tracing"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-tracing-proc-macro"
+version = "11.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-transaction-pool"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-transaction-pool-api"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sc-utils"
+version = "14.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-api"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-api-proc-macro"
+version = "15.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-application-crypto"
+version = "30.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-arithmetic"
+version = "23.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-authority-discovery"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-block-builder"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-blockchain"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-consensus"
+version = "0.32.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-consensus-aura"
+version = "0.32.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-consensus-babe"
+version = "0.32.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-consensus-grandpa"
+version = "13.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-consensus-slots"
+version = "0.32.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-core"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-crypto-ec-utils"
+version = "0.10.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-crypto-hashing"
+version = "0.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-crypto-hashing-proc-macro"
+version = "0.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-database"
+version = "10.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-debug-derive"
+version = "14.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-externalities"
+version = "0.25.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-genesis-builder"
+version = "0.7.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-inherents"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-io"
+version = "30.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-keyring"
+version = "31.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-keystore"
+version = "0.34.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-maybe-compressed-blob"
+version = "11.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-metadata-ir"
+version = "0.6.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-mixnet"
+version = "0.4.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-mmr-primitives"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-npos-elections"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-offchain"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-panic-handler"
+version = "13.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-rpc"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-runtime"
+version = "31.0.1"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-runtime-interface"
+version = "24.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-runtime-interface-proc-macro"
+version = "17.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-session"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-staking"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-state-machine"
+version = "0.35.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-statement-store"
+version = "10.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-std"
+version = "14.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-storage"
+version = "19.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-timestamp"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-tracing"
+version = "16.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-transaction-pool"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-transaction-storage-proof"
+version = "26.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-trie"
+version = "29.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-version"
+version = "29.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-version-proc-macro"
+version = "13.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-wasm-interface"
+version = "20.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "sp-weights"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "staging-xcm"
+version = "7.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "substrate-build-script-utils"
+version = "11.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "substrate-frame-rpc-system"
+version = "28.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "substrate-prometheus-endpoint"
+version = "0.17.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "substrate-rpc-client"
+version = "0.33.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "substrate-state-trie-migration-rpc"
+version = "27.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "substrate-wasm-builder"
+version = "17.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "try-runtime-cli"
+version = "0.38.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
+
+[[patch.unused]]
+name = "xcm-procedural"
+version = "7.0.0"
+source = "git+file:///Users/jamshed/Documents/projects/palliora-node/polkadot-sdk-fork?rev=838c1170ebb5fad0605c889d149b9bd10d834c18#838c1170ebb5fad0605c889d149b9bd10d834c18"
